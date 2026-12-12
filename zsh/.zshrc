@@ -100,3 +100,5 @@ alias lg='lazygit'
 # ─── Syntax Highlighting (must be loaded last) ───────────────────────
 [[ -f "$BREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]] && \
     source "$BREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+
+alias oi="/Users/yuchenzhang/Documents/OI/scripts/oi"
